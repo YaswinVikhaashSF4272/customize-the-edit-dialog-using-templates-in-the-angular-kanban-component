@@ -5,7 +5,8 @@ A quick-start Angular project that shows how to customize the Angular Kanban com
 Refer to the following documentation to learn about the Angular Kanban component: 
 https://ej2.syncfusion.com/angular/documentation/kanban/dialog#dialog-template 
 
-Check out this online example of the Angular Kanban component: https://ej2.syncfusion.com/angular/demos/#/material3/kanban/dialog-editing 
+Check out this online example of the Angular Kanban component: 
+https://ej2.syncfusion.com/angular/demos/#/material3/kanban/dialog-editing 
 
 Make sure you have the latest versions of Node.js and Visual Studio Code on your machine before working with this project.
 
