@@ -1,0 +1,62 @@
+<ejs-kanban keyField='Status' 
+  [dataSource]='kanbanData' 
+  [cardSettings]='cardSettings'
+  [swimlaneSettings]="swimlaneSettings"
+  [dialogSettings]="dialogSettings">
+ <e-columns>
+  <e-column headerText='To Do' keyField='Open'></e-column>
+  <e-column headerText='In Progress' keyField='InProgress'></e-column>
+  <e-column headerText='In Review' keyField='Review'></e-column>
+  <e-column headerText='Completed' keyField='Close'></e-column>
+ </e-columns>
+ <ng-template #dialogSettingsTemplate let-data>
+  <table>
+    <tbody>
+      <tr>
+        <td class="e-label">ID</td>
+        <td>
+          <div class="e-float-input e-control-wrapper">
+            <input id="Id" name="Id" type="text" value='{{data.Id}}'
+            class="e-field" disabled/>
+          </div>
+        </td>
+      </tr>
+      <tr>
+        <td class="e-label">Status</td>
+        <td>
+          <ejs-dropdownlist [dataSource]="statusData" id="Status"
+          name="Status" value='{{data.Status}}' placeholder="Status"
+          cssClass="e-field"></ejs-dropdownlist>
+        </td>
+      </tr>
+      <tr>
+        <td class="e-label">Assignee</td>
+        <td>
+          <ejs-dropdownlist id='Assignee' name="Assignee" 
+            cssClass="e-field" [dataSource]='assigneeData' 
+            value='{{data.Assignee}}' placeholder='Assignee'>
+          </ejs-dropdownlist>
+        </td>
+       </tr>
+       <tr>
+         <td class="e-label">Priority</td>
+           <td>
+             <ejs-dropdownlist type="text" name="Priority" id="Priority" 
+               cssClass="e-field" placeholder='Priority' 
+               [dataSource]='priorityData' value='{{data.Priority}}'>
+             </ejs-dropdownlist>
+         </td>
+        </tr>
+        <tr>
+          <td class="e-label">Summary</td>
+          <td>
+            <div class="e-float-input e-control-wrapper">
+              <ejs-textarea id="Summary" name="Summary"
+              cssClass="e-field" value='{{data.Summary}}'></ejs-textarea>
+            </div>
+          </td>
+        </tr>
+    </tbody>
+  </table>
+ </ng-template>
+</ejs-kanban>
